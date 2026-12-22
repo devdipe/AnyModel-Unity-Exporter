@@ -11,4 +11,7 @@ Initial public release of the Unity Editor exporter for **AnyModel** (`.mcavatar
 
 ## Install
 
-Extract `AnyModel-Unity-Exporter-1.5.0.zip` into your Unity project so scripts live under `Assets/AnyModelUnityExporter/Editor/`, then open **Tools → AnyModel → Avatar Exporter**.
+- **`.unitypackage` (recommended):** Import `AnyModel-Unity-Exporter-1.5.0.unitypackage` via **Assets → Import Package → Custom Package…** (or double-click it with Unity open).
+- **`.zip`:** Extract `AnyModel-Unity-Exporter-1.5.0.zip` into your Unity project so scripts live under `Assets/AnyModelUnityExporter/Editor/`.
+
+Then open **Tools → AnyModel → Avatar Exporter**.

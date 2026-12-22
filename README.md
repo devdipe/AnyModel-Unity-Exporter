@@ -14,9 +14,10 @@ Companion Blender add-on: [devdipe/AnyModel-Blender-Addon](https://github.com/de
 
 ## Install in Unity
 
-1. Download `AnyModel-Unity-Exporter-1.5.0.zip` from [GitHub Releases](https://github.com/devdipe/AnyModel-Unity-Exporter/releases/latest) (or copy `Assets/AnyModelUnityExporter/` from this repository).
-2. Drop the `AnyModelUnityExporter` folder into your Unity project's `Assets/` directory (tested on Unity **2022.3.22f1**).
-3. Wait for Unity to compile, then open **Tools → AnyModel → Avatar Exporter**.
+- **Option 1 (`.unitypackage` — recommended):** Download `AnyModel-Unity-Exporter-1.5.0.unitypackage` from [GitHub Releases](https://github.com/devdipe/AnyModel-Unity-Exporter/releases/latest) and double-click it (or in Unity: **Assets → Import Package → Custom Package…**).
+- **Option 2 (`.zip`):** Download `AnyModel-Unity-Exporter-1.5.0.zip` from [GitHub Releases](https://github.com/devdipe/AnyModel-Unity-Exporter/releases/latest) and extract it into your Unity project so scripts live under `Assets/AnyModelUnityExporter/Editor/` (tested on Unity **2022.3.22f1**).
+
+Wait for Unity to compile, then open **Tools → AnyModel → Avatar Exporter**.
 
 ## Contents
 
