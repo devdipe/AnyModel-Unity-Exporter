@@ -16,4 +16,4 @@ Initial public release of the Unity Editor exporter for **AnyModel** (`.mcavatar
 
 Then open **Tools → AnyModel → Avatar Exporter**.
 
-Export your avatars into **`.minecraft/config/AnyModel/custom/`** (you can open it in-game via **G → Avatars → Folder**, then click **Refresh** to select your avatar).
+Export your avatars into **`.minecraft/config/AnyModel/custom/`** (you can open it in-game via **C → Avatars → Open custom folder**, then click **Refresh** to select your avatar).

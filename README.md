@@ -27,7 +27,7 @@ Export your avatars (`.mcavatar` package / folder) directly into your Minecraft 
 .minecraft/config/AnyModel/custom/
 ```
 
-Tip: You can also open that folder directly from inside Minecraft via **G → Avatars → Folder**. After exporting or copying the avatar there, click **Refresh** and select it!
+Tip: You can also open that folder directly from inside Minecraft via **C → Avatars → Open custom folder**. After exporting or copying the avatar there, click **Refresh** and select it!
 
 ## Contents
 
