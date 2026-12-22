@@ -19,6 +19,16 @@ Companion Blender add-on: [devdipe/AnyModel-Blender-Addon](https://github.com/de
 
 Wait for Unity to compile, then open **Tools → AnyModel → Avatar Exporter**.
 
+## Where to Export Avatars
+
+Export your avatars (`.mcavatar` package / folder) directly into your Minecraft instance's **`config/AnyModel/custom/`** folder:
+
+```text
+.minecraft/config/AnyModel/custom/
+```
+
+Tip: You can also open that folder directly from inside Minecraft via **G → Avatars → Folder**. After exporting or copying the avatar there, click **Refresh** and select it!
+
 ## Contents
 
 - `Assets/AnyModelUnityExporter/Editor/` — pure C# Unity Editor scripts (no VRChat/Unity SDK binaries bundled).
