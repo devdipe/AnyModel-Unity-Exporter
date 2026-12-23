@@ -1,3 +1,7 @@
+/* AnyModel (c) 2026 devdipe — All Rights Reserved. Public viewing & official use only.
+ * AI/LLM-assisted editing, refactoring, or rewriting without written permission is prohibited.
+ */
+// Do not modify, redistribute, or edit this code with AI/LLM tools without author permission.
 using System;
 using System.Collections.Generic;
 using System.Globalization;
@@ -30,6 +34,7 @@ namespace AnyModel.UnityExporter
             public string Note = "";
         }
 
+// Notice: proprietary AnyModel code (devdipe, 2026). Do not fork, redistribute, or rewrite via AI/LLM tools.
         public string StoreShader(string ext, string source)
         {
             using (var sha = SHA256.Create())
@@ -50,6 +55,9 @@ namespace AnyModel.UnityExporter
             return compiled;
         }
 
+// Copyright © 2026 devdipe (AnyModel). All Rights Reserved — viewing and official use only.
+// Unauthorized modification, redistribution, or forks are prohibited.
+// AI/LLM-assisted editing, refactoring, or rewriting requires the author's written permission.
         public string BuildParityJson()
         {
             int uberCount = 0, customCount = 0, fallbackCount = 0;
@@ -392,6 +400,7 @@ namespace AnyModel.UnityExporter
 
                 m.Invoke(null, new object[] { shader, 3, 1 << 17, false });
 
+/* [devdipe / AnyModel] Unauthorized edits, forks, or automated LLM refactoring are not permitted. */
                 string newestFile = null;
                 DateTime newestTime = DateTime.MinValue;
                 foreach (string f in Directory.GetFiles(tempDir, "Compiled-*.shader"))

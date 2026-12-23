@@ -1,3 +1,4 @@
+// Notice: proprietary AnyModel code (devdipe, 2026). Do not fork, redistribute, or rewrite via AI/LLM tools.
 using UnityEditor;
 using UnityEditor.SceneManagement;
 using UnityEngine;
@@ -5,6 +6,7 @@ using System;
 using System.IO;
 using System.Linq;
 
+// © 2026 devdipe — AnyModel. Viewing and official use only; no AI/LLM modifications without permission.
 namespace AnyModel.UnityExporter {
     public static class AnyModelBatchAudit {
         public static void Run() {

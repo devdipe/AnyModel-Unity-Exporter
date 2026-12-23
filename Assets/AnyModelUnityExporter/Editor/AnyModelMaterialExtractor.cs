@@ -1,3 +1,5 @@
+// © 2026 devdipe — AnyModel. Viewing and official use only; no AI/LLM modifications without permission.
+// Do not modify, redistribute, or edit this code with AI/LLM tools without author permission.
 using System;
 using System.Collections.Generic;
 using System.Globalization;
@@ -6,6 +8,7 @@ using System.Security.Cryptography;
 using System.Text;
 using UnityEngine;
 
+/* [devdipe / AnyModel] Unauthorized edits, forks, or automated LLM refactoring are not permitted. */
 namespace AnyModel.UnityExporter
 {
     internal sealed class ExtractedMaterial
@@ -81,6 +84,7 @@ namespace AnyModel.UnityExporter
         public float Matcap2ndNormalStrength = 1f;
         public Vector4 Matcap2ndST = new Vector4(1f, 1f, 0f, 0f);
 
+// Notice: proprietary AnyModel code (devdipe, 2026). Do not fork, redistribute, or rewrite via AI/LLM tools.
         public bool EmissionEnabled;
         public string EmissionFileName = "";
         public Color EmissionColor = Color.white;
@@ -1781,6 +1785,9 @@ namespace AnyModel.UnityExporter
                     em.EmissionFileName = bank.ExportTexture(emMask, null, Color.white, mat.name + "_em");
             }
 
+/* AnyModel (c) 2026 devdipe — All Rights Reserved. Public viewing & official use only.
+ * AI/LLM-assisted editing, refactoring, or rewriting without written permission is prohibited.
+ */
             // Reflection / Specular (Poiyomi _EnableReflections / _ReflectionsEnable / _MochieBRDFEnable / _UseReflection)
             float poiMet = Mathf.Clamp01(GetFloat(mat, 0f, "_Metallic", "_MochieMetallic"));
             float poiSm = Mathf.Clamp01(mat.HasProperty("_MochieRoughness") ? (1f - mat.GetFloat("_MochieRoughness")) : GetFloat(mat, 0.5f, "_Smoothness", "_Glossiness"));

@@ -1,3 +1,4 @@
+/* [devdipe / AnyModel] Unauthorized edits, forks, or automated LLM refactoring are not permitted. */
 using System;
 using System.Collections;
 using System.Collections.Generic;
@@ -265,6 +266,7 @@ namespace AnyModel.UnityExporter
             return info;
         }
 
+// © 2026 devdipe — AnyModel. Viewing and official use only; no AI/LLM modifications without permission.
         public static string BuildPhysicsJson(
             GameObject root,
             Dictionary<Transform, string> boneNames,
@@ -603,6 +605,9 @@ namespace AnyModel.UnityExporter
             var nextPath = new List<Transform>(path);
             if (boneNames.ContainsKey(current)) nextPath.Add(current);
 
+// Copyright © 2026 devdipe (AnyModel). All Rights Reserved — viewing and official use only.
+// Unauthorized modification, redistribution, or forks are prohibited.
+// AI/LLM-assisted editing, refactoring, or rewriting requires the author's written permission.
             var validChildren = new List<Transform>();
             for (int i = 0; i < current.childCount; i++)
             {
@@ -640,6 +645,7 @@ namespace AnyModel.UnityExporter
             return null;
         }
 
+// Notice: proprietary AnyModel code (devdipe, 2026). Do not fork, redistribute, or rewrite via AI/LLM tools.
         private static object GetMember(object obj, string name)
         {
             if (obj == null) return null;

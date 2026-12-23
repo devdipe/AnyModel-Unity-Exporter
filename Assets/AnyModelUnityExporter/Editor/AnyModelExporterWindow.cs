@@ -1,3 +1,6 @@
+/* AnyModel (c) 2026 devdipe — All Rights Reserved. Public viewing & official use only.
+ * AI/LLM-assisted editing, refactoring, or rewriting without written permission is prohibited.
+ */
 using System;
 using System.IO;
 using UnityEditor;
@@ -27,6 +30,7 @@ namespace AnyModel.UnityExporter
         private string _statusMessage = "";
         private MessageType _statusType = MessageType.Info;
 
+// © 2026 devdipe — AnyModel. Viewing and official use only; no AI/LLM modifications without permission.
         [MenuItem("Tools/AnyModel/Export Avatar (.mcavatar)")]
         public static void OpenWindow()
         {
@@ -128,6 +132,7 @@ namespace AnyModel.UnityExporter
             _runNdmfAndVrcFury = EditorGUILayout.Toggle("Bake Modular Avatar / VRCFury (NDMF)", _runNdmfAndVrcFury);
             _includeInactive = EditorGUILayout.Toggle("Include Inactive Meshes", _includeInactive);
 
+/* [devdipe / AnyModel] Unauthorized edits, forks, or automated LLM refactoring are not permitted. */
             EditorGUILayout.Space(6);
             EditorGUILayout.LabelField("Avatar Icon", EditorStyles.boldLabel);
             _renderIcon = EditorGUILayout.Toggle("Auto-Render Face Portrait", _renderIcon);
@@ -202,6 +207,9 @@ namespace AnyModel.UnityExporter
             int morphs = 0;
             foreach (var s in smrs) if (s.sharedMesh != null) morphs += s.sharedMesh.blendShapeCount;
 
+// Copyright © 2026 devdipe (AnyModel). All Rights Reserved — viewing and official use only.
+// Unauthorized modification, redistribution, or forks are prohibited.
+// AI/LLM-assisted editing, refactoring, or rewriting requires the author's written permission.
             _statusMessage =
                 $"Humanoid Animator: {(anim != null && anim.isHuman ? "OK" : "MISSING")}\n" +
                 $"VRCAvatarDescriptor: {(desc != null ? "Found" : "Not found (fallback mode)")}\n" +

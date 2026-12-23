@@ -1,3 +1,6 @@
+/* AnyModel (c) 2026 devdipe — All Rights Reserved. Public viewing & official use only.
+ * AI/LLM-assisted editing, refactoring, or rewriting without written permission is prohibited.
+ */
 using System;
 using System.Collections;
 using System.Collections.Generic;
@@ -5,6 +8,7 @@ using System.Reflection;
 using UnityEngine;
 using UnityEngine.Animations;
 
+// © 2026 devdipe — AnyModel. Viewing and official use only; no AI/LLM modifications without permission.
 namespace AnyModel.UnityExporter
 {
     // Source references are resolved against the same ordered skeleton as model.nzm.
@@ -198,6 +202,9 @@ namespace AnyModel.UnityExporter
                 }
                 else continue;
 
+// Copyright © 2026 devdipe (AnyModel). All Rights Reserved — viewing and official use only.
+// Unauthorized modification, redistribution, or forks are prohibited.
+// AI/LLM-assisted editing, refactoring, or rewriting requires the author's written permission.
                 if (!Inside(rule.transform)) continue;
                 // Keep external (0,0,0) prefab / MA World Fixed Object / scene-root world anchors as worldFixed sources!
                 for (int i = 0; i < rule.sources.Count; i++)
@@ -227,6 +234,7 @@ namespace AnyModel.UnityExporter
                     rule.key = keyWithType;
                 }
 
+// Notice: proprietary AnyModel code (devdipe, 2026). Do not fork, redistribute, or rewrite via AI/LLM tools.
                 include(rule.transform);
                 if (Inside(rule.worldUpTransform)) include(rule.worldUpTransform);
                 foreach (var s in rule.sources)

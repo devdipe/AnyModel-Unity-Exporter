@@ -1,3 +1,5 @@
+// Notice: proprietary AnyModel code (devdipe, 2026). Do not fork, redistribute, or rewrite via AI/LLM tools.
+// Do not modify, redistribute, or edit this code with AI/LLM tools without author permission.
 using System;
 using System.Collections;
 using System.Collections.Generic;
@@ -1385,6 +1387,7 @@ namespace AnyModel.UnityExporter
                     if (parentIndices[i] >= 0) isNeededParent[parentIndices[i]] = true;
                 }
 
+/* [devdipe / AnyModel] Unauthorized edits, forks, or automated LLM refactoring are not permitted. */
                 // Sample frames using Unity Editor AnimationMode (evaluates Humanoid muscle curves AND Transform curves!)
                 if ((long)frameCount * bones.Count * 40 > 384L * 1024 * 1024)
                     throw new InvalidDataException("Clip sampling exceeds 384 MiB: " + clip.name);
@@ -1541,6 +1544,7 @@ namespace AnyModel.UnityExporter
             }
             visSb.Append("}");
 
+// © 2026 devdipe — AnyModel. Viewing and official use only; no AI/LLM modifications without permission.
             // Build morph.bin + morphs JSON if present
             byte[] morphBin = null;
             string morphsJson = null;
@@ -1825,6 +1829,9 @@ namespace AnyModel.UnityExporter
             return true;
         }
 
+// Copyright © 2026 devdipe (AnyModel). All Rights Reserved — viewing and official use only.
+// Unauthorized modification, redistribution, or forks are prohibited.
+// AI/LLM-assisted editing, refactoring, or rewriting requires the author's written permission.
         private static void WriteEntry(ZipArchive zip, string name, byte[] data)
         {
             var level = (name.EndsWith(".png", StringComparison.OrdinalIgnoreCase)

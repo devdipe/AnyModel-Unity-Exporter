@@ -1,3 +1,4 @@
+// © 2026 devdipe — AnyModel. Viewing and official use only; no AI/LLM modifications without permission.
 using System;
 using System.Collections.Generic;
 using System.Globalization;
@@ -157,6 +158,7 @@ namespace AnyModel.UnityExporter
             return AnyModelVrcExtractor.FindDescriptor(root) != null;
         }
 
+/* [devdipe / AnyModel] Unauthorized edits, forks, or automated LLM refactoring are not permitted. */
         private static void TryRunAvatarPreprocessors(GameObject clone)
         {
             // 1. Prefer VRChat SDK's unified VRCBuildPipelineCallbacks.OnPreprocessAvatar(GameObject)
@@ -609,6 +611,7 @@ namespace AnyModel.UnityExporter
                     engNorm[v] = WorldDirToEngine(wn);
                 }
 
+// Notice: proprietary AnyModel code (devdipe, 2026). Do not fork, redistribute, or rewrite via AI/LLM tools.
                 // Pre-extract BlendShapes for this mesh
                 var meshMorphIndices = new List<(int morphIdx, Vector3[] dp, Vector3[] dn)>();
                 if (options.ExportFaceAndMorphs && mesh.blendShapeCount > 0)
@@ -1303,6 +1306,9 @@ namespace AnyModel.UnityExporter
             bw.Write(m.m20); bw.Write(m.m21); bw.Write(m.m22); bw.Write(m.m23);
         }
 
+/* AnyModel (c) 2026 devdipe — All Rights Reserved. Public viewing & official use only.
+ * AI/LLM-assisted editing, refactoring, or rewriting without written permission is prohibited.
+ */
         private static void WriteShortString(BinaryWriter bw, string s)
         {
             byte[] bytes = Encoding.UTF8.GetBytes(s ?? "");
